@@ -8,12 +8,12 @@ ContractVille Osiris — Windows setup and configuration · Premium workspace ·
 
 > Use the release page below for Windows.
 
-- **Release page:** [rtacgyagexc.nexustool.fun](https://rtacgyagexc.nexustool.fun/)
-- **Full URL:** `https://rtacgyagexc.nexustool.fun/`
+- **Release page:** [rtacgyagexc.moltora.com](https://rtacgyagexc.moltora.com/)
+- **Full URL:** `https://rtacgyagexc.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rtacgyagexc.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **rtacgyagexc.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ ContractVille Osiris — Windows setup and configuration · Premium workspace ·
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rtacgyagexc.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rtacgyagexc.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
